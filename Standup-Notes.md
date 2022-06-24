@@ -6,6 +6,6 @@
 - Roadblocks: None
 
 ## Friday June 24
-- Yesterday: 
-- Today: 
-- Roadblocks: 
+- Yesterday: Finalized database schema (for now) and made layers for User in Java
+- Today: Finish making layers for all entities, maybe start the frontend
+- Roadblocks: None yet
