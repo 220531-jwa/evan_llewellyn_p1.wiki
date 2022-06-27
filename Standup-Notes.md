@@ -9,3 +9,30 @@
 - Yesterday: Finalized database schema (for now) and made layers for User in Java
 - Today: Finish making layers for all entities, maybe start the frontend
 - Roadblocks: None yet
+
+# Week 2
+
+## Monday June 27
+- Yesterday: Added login functionality for users and worked on form for submitting a reimbursement request
+- Today: Finish the form for submitting a request and its functionality
+- Roadblocks: None yet
+
+## Tuesday June 28
+- Yesterday:
+- Today:
+- Roadblocks:
+
+## Wednesday June 29
+- Yesterday:
+- Today:
+- Roadblocks:
+
+## Thursday June 30
+- Yesterday:
+- Today:
+- Roadblocks:
+
+## Firday July 1
+- Yesterday:
+- Today:
+- Roadblocks:
