@@ -20,7 +20,7 @@
 ## Tuesday June 28
 - Yesterday: Was able to get the form to be submittable, edited database after talking to Dan
 - Today: Finish refactoring backend and frontend after changing database, maybe create homepages for employee and finance manager if time
-- Roadblocks: Had to refactor the database, more of a setback
+- Roadblocks: Had to refactor the database
 
 ## Wednesday June 29
 - Yesterday:
