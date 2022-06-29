@@ -18,14 +18,14 @@
 - Roadblocks: None yet
 
 ## Tuesday June 28
-- Yesterday: Was able to get the form to be submittable, edited database after talking to Dan
+- Yesterday: Was able to get the form to be submittable, edited the database after talking to Dan
 - Today: Finish refactoring backend and frontend after changing database, maybe create homepages for employee and finance manager if time
 - Roadblocks: Had to refactor the database
 
 ## Wednesday June 29
-- Yesterday:
-- Today:
-- Roadblocks:
+- Yesterday: Finished refactoring backend and frontend, created most of the homepage for employee and finance manager
+- Today: Finish homepage, start making tests
+- Roadblocks: No
 
 ## Thursday June 30
 - Yesterday:
