@@ -28,9 +28,9 @@
 - Roadblocks: No
 
 ## Thursday June 30
-- Yesterday:
-- Today:
-- Roadblocks:
+- Yesterday: Refactored parts of Reimbursement DAO I missed before, added some Postman and services tests
+- Today: Finish up frontend and keep adding Postman and services tests
+- Roadblocks: No
 
 ## Firday July 1
 - Yesterday:
