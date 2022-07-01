@@ -25,14 +25,14 @@
 ## Wednesday June 29
 - Yesterday: Finished refactoring backend and frontend, created most of the homepage for employee and finance manager
 - Today: Finish homepage, start making tests
-- Roadblocks: No
+- Roadblocks: None
 
 ## Thursday June 30
 - Yesterday: Refactored parts of Reimbursement DAO I missed before, added some Postman and services tests
-- Today: Finish up frontend and keep adding Postman and services tests
-- Roadblocks: No
+- Today: Finish up the frontend and keep adding Postman and services tests
+- Roadblocks: None
 
 ## Firday July 1
-- Yesterday:
-- Today:
-- Roadblocks:
+- Yesterday: Small refactoring of backend, finished up most of frontend, made reimbursement service tests
+- Today: Focus on making selenium tests and edit frontend as needed
+- Roadblocks: None
